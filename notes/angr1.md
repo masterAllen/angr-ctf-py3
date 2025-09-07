@@ -66,7 +66,7 @@ import sys
 
 def main(argv):
     # Create an Angr project.
-    path_to_binary = './00_angr_find'  # :string
+    path_to_binary = '../challenges/00_angr_find'  # :string
     project = angr.Project(path_to_binary)
 
     initial_state = project.factory.entry_state()
@@ -96,7 +96,7 @@ import angr
 import sys
 
 def main(argv):
-    path_to_binary = './01_angr_avoid'
+    path_to_binary = '../challenges/01_angr_avoid'
     project = angr.Project(path_to_binary)
     initial_state = project.factory.entry_state()
     simulation = project.factory.simgr(initial_state)
@@ -124,7 +124,7 @@ import angr
 import sys
 
 def main(argv):
-    path_to_binary = './02_angr_find_condition'
+    path_to_binary = '../challenges/02_angr_find_condition'
     project = angr.Project(path_to_binary)
     initial_state = project.factory.entry_state()
     simulation = project.factory.simgr(initial_state)

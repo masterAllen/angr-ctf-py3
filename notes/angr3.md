@@ -54,7 +54,7 @@ import claripy
 import sys
 
 def main(argv):
-    path_to_binary = './07_angr_symbolic_file'
+    path_to_binary = '../challenges/07_angr_symbolic_file'
     project = angr.Project(path_to_binary)
 
     start_address = 0x080488EE

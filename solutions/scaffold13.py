@@ -6,9 +6,11 @@
 import angr
 import claripy
 import sys
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 def main(argv):
-    path_to_binary = "./13_angr_static_binary" 
+    path_to_binary = "../challenges/13_angr_static_binary" 
     project = angr.Project(path_to_binary, auto_load_libs=False)
     initial_state = project.factory.entry_state()
 

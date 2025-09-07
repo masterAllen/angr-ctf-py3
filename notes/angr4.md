@@ -45,7 +45,7 @@ import claripy
 import sys
 
 def main(argv):
-    path_to_binary = './08_angr_constraints'
+    path_to_binary = '../challenges/08_angr_constraints'
     project = angr.Project(path_to_binary)
 
     # Angr 是可以处理 scanf("%16s") 这种形式的，最初的几道题都是这样的形式
@@ -111,7 +111,7 @@ import claripy
 import sys
 
 def main(argv):
-    path_to_binary = './09_angr_hooks'
+    path_to_binary = '../challenges/09_angr_hooks'
     project = angr.Project(path_to_binary)
 
     initial_state = project.factory.entry_state()
@@ -172,7 +172,7 @@ import claripy
 import sys
 
 def main(argv):
-    path_to_binary = './10_angr_simprocedures'
+    path_to_binary = '../challenges/10_angr_simprocedures'
     project = angr.Project(path_to_binary)
     initial_state = project.factory.entry_state()
 
@@ -239,7 +239,7 @@ import claripy
 import sys
 
 def main(argv):
-    path_to_binary = './11_angr_sim_scanf'
+    path_to_binary = '../challenges/11_angr_sim_scanf'
     project = angr.Project(path_to_binary)
 
     initial_state = project.factory.entry_state()

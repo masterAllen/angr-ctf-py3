@@ -3,9 +3,11 @@
 # 所以需要添加一个 avoidme 地址，一旦发现到这了就赶紧回头
 import angr
 import sys
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 def main(argv):
-    path_to_binary = './01_angr_avoid'
+    path_to_binary = '../challenges/01_angr_avoid'
     project = angr.Project(path_to_binary)
     initial_state = project.factory.entry_state()
     simulation = project.factory.simgr(initial_state)

@@ -3,9 +3,11 @@
 import angr
 import claripy
 import sys
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 def main(argv):
-    path_to_binary = './09_angr_hooks'
+    path_to_binary = '../challenges/09_angr_hooks'
     project = angr.Project(path_to_binary)
 
     # Angr 是可以处理 scanf("%16s") 这种形式的，最初的几道题都是这样的形式

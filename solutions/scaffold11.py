@@ -4,9 +4,11 @@
 import angr
 import claripy
 import sys
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 def main(argv):
-    path_to_binary = './11_angr_sim_scanf'
+    path_to_binary = '../challenges/11_angr_sim_scanf'
     project = angr.Project(path_to_binary)
 
     initial_state = project.factory.entry_state()

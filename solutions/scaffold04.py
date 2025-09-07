@@ -1,9 +1,11 @@
 import angr
 import claripy
 import sys
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 def main(argv):
-    path_to_binary = './04_angr_symbolic_stack'
+    path_to_binary = '../challenges/04_angr_symbolic_stack'
     project = angr.Project(path_to_binary)
 
     start_address = 0x080486B2

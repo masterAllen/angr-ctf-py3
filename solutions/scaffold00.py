@@ -1,5 +1,7 @@
 import angr
 import sys
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 def main(argv):
     # Create an Angr project.

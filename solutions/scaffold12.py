@@ -3,9 +3,11 @@
 import angr
 import claripy
 import sys
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 def main(argv):
-    path_to_binary = "./12_angr_veritesting" 
+    path_to_binary = "../challenges/12_angr_veritesting" 
     project = angr.Project(path_to_binary)
     initial_state = project.factory.entry_state()
     # 使用 veritesting，可以自动帮我们解决路径爆炸

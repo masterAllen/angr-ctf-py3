@@ -2,9 +2,11 @@
 # 做法是将传入 angr 的变量从 地址 变为 状态
 import angr
 import sys
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 def main(argv):
-    path_to_binary = './02_angr_find_condition'
+    path_to_binary = '../challenges/02_angr_find_condition'
     project = angr.Project(path_to_binary)
     initial_state = project.factory.entry_state()
     simulation = project.factory.simgr(initial_state)

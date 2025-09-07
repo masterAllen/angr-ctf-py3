@@ -5,9 +5,11 @@
 import angr
 import claripy
 import sys
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 def main(argv):
-    path_to_binary = './10_angr_simprocedures'
+    path_to_binary = '../challenges/10_angr_simprocedures'
     project = angr.Project(path_to_binary)
     initial_state = project.factory.entry_state()
 

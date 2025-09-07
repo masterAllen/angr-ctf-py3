@@ -1,9 +1,11 @@
 import angr
 import claripy
 import sys
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 def main(argv):
-    path_to_binary = './06_angr_symbolic_dynamic_memory'
+    path_to_binary = '../challenges/06_angr_symbolic_dynamic_memory'
     project = angr.Project(path_to_binary)
 
     start_address = 0x080486B3

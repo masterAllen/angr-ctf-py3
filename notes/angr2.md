@@ -62,7 +62,7 @@ import claripy
 import sys
 
 def main(argv):
-    path_to_binary = './03_angr_symbolic_registers'
+    path_to_binary = '../challenges/03_angr_symbolic_registers'
     project = angr.Project(path_to_binary)
 
     # 这题不同的是，需要处理 scanf 
@@ -151,7 +151,7 @@ import claripy
 import sys
 
 def main(argv):
-    path_to_binary = './04_angr_symbolic_stack'
+    path_to_binary = '../challenges/04_angr_symbolic_stack'
     project = angr.Project(path_to_binary)
 
     start_address = 0x080486B2
@@ -214,7 +214,7 @@ import claripy
 import sys
 
 def main(argv):
-    path_to_binary = './05_angr_symbolic_memory'
+    path_to_binary = '../challenges/05_angr_symbolic_memory'
     project = angr.Project(path_to_binary)
 
     # 0x0804861C: after scanf()
@@ -305,7 +305,7 @@ import claripy
 import sys
 
 def main(argv):
-    path_to_binary = './06_angr_symbolic_dynamic_memory'
+    path_to_binary = '../challenges/06_angr_symbolic_dynamic_memory'
     project = angr.Project(path_to_binary)
 
     start_address = 0x080486B3
